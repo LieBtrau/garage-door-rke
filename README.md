@@ -37,3 +37,15 @@ This protocol is not vulnerable to rolljam attacks, which is a problem in [rolli
 
 The controller also includes a web-interface.  By browsing to its fixed local IP-address, a webpage on your smartphone opens.  If you type the correct pin code, the garage door will open.
 Security of this web-interface relies on the secrecy of your wifi password and the secret pin.
+
+# Update
+- 2026-05-24 : The remote controller didn't survive a session in the washing machine.  I disassembled it and it now looks like this: 
+<figure>
+  <img src="./doc/20260524_204537.jpg" alt="disassembled remote" width="400"/>
+  <figcaption>Disassembled remote</figcaption>
+</figure>
+* If I ever make a new one, it'll be more compact, maybe based on STM32WLE5 or STM32WL5MOC.  So that it can be attached to a keychain.  This would also reduce the risk of it ending up in the washing machine again.  
+* A battery level indicator would be nice as well.
+* A smaller and likely non-rechargeable battery will be used (CR2032?).  In those four years of operation, the current battery never needed recharging.
+
+But I'll probably end up ordering a new remote (original or clone).
